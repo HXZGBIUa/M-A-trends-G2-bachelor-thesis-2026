@@ -1,0 +1,1 @@
+# M-A-trends-G2-bachelor-thesis-2026
